@@ -38,9 +38,7 @@ The **git merge** command is at the core of GitLab Flow, allowing for smooth int
 
 ## GitLab Flow Demo Video 🎥
 
-<p align="center">
-  [![GitLab Flow Demo](https://github.com/MariferVL/devops-lab-gitlabflow/blob/main/git-image.gif?raw=true)](https://github.com/MariferVL/devops-lab-gitlabflow/blob/main/git.mp4)
-</p>
+[![GitLab Flow Demo](https://github.com/MariferVL/devops-lab-gitlabflow/blob/main/git-image.gif?raw=true)](https://github.com/MariferVL/devops-lab-gitlabflow/blob/main/git.mp4)
 
 ## GitLab Flow: Environment Branches Diagram 🖼️
 
