@@ -36,12 +36,11 @@ The **git merge** command is at the core of GitLab Flow, allowing for smooth int
     git push origin main
     ```
 
-## Demo Video 🎥
+## GitLab Flow Demo Video 🎥
 
-Here is a 17-second demo of the GitLab Flow commands in action:
-
-[![GitLab Flow Demo](https://github.com/MariferVL/devops-lab-gitlabflow/blob/main/git-image.gif?raw=true)](https://github.com/MariferVL/devops-lab-gitlabflow/blob/main/git.mp4)
----
+<p align="center">
+  [![GitLab Flow Demo](https://github.com/MariferVL/devops-lab-gitlabflow/blob/main/git-image.gif?raw=true)](https://github.com/MariferVL/devops-lab-gitlabflow/blob/main/git.mp4)
+</p>
 
 ## GitLab Flow: Environment Branches Diagram 🖼️
 
