@@ -1,5 +1,3 @@
-# GitLab Flow: Branching Strategy & Git Merge Command
-
 ## Overview
 GitLab Flow is a branching strategy designed to merge the best features of **Git Flow** and **GitHub Flow**. It provides flexibility and structure to the DevOps pipeline, enabling efficient collaboration and continuous integration, with a focus on rapid feature delivery while maintaining stability in the main branch.
 
@@ -42,7 +40,7 @@ The **git merge** command is at the core of GitLab Flow, allowing for smooth int
 
 Here is a 17-second demo of the GitLab Flow commands in action:
 
-
+[![GitLab Flow Demo](https://github.com/MariferVL/devops-lab-gitlabflow/blob/main/git-image.gif?raw=true)](https://github.com/MariferVL/devops-lab-gitlabflow/blob/main/git.mp4)
 ---
 
 ## GitLab Flow: Environment Branches Diagram 🖼️
@@ -50,7 +48,7 @@ Here is a 17-second demo of the GitLab Flow commands in action:
 
 <p align="center">
     <br>
-    <img src="https://gitlab.cn/docs/14.0/ee/topics/img/gitlab_flow_environment_branches.png" alt="GitLab Flow Environment Branches" width="60%" />
+    <img src="https://gitlab.cn/docs/14.0/ee/topics/img/gitlab_flow_environment_branches.png" alt="GitLab Flow Environment Branches" width="330" />
 </p>
 
 This diagram visualizes how GitLab Flow manages code deployment across different environments. It shows how commits flow downstream from the main branch to staging, pre-production, and production branches through merge requests. This ensures that each environment is tested before code is deployed to production.
