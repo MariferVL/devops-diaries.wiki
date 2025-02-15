@@ -1,16 +1,4 @@
 
-## Table of Contents
-1. [Introduction](#introduction)
-2. [Getting Started with Jira](#getting-started-with-jira)
-3. [Core Features](#core-features)
-4. [Using Jira for Project Management](#using-jira-for-project-management)
-5. [Best Practices](#best-practices)
-6. [AI Enhancements](#ai-enhancements)
-7. [Recent Updates](#recent-updates-2025)
-8. [Additional Resources](#additional-resources)
-
----
-
 ## Introduction 📖
 
 Welcome to the **Jira 2025 Comprehensive Guide and Updates**! This wiki is designed to help new users get started with Jira and understand its core features, as well as provide information on the latest updates and best practices.
