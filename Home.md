@@ -51,5 +51,3 @@ Explore a curated list of valuable learning resources:
 - [Docker Documentation](https://docs.docker.com/)
 - [Jira Documentation](https://www.atlassian.com/software/jira/guides/getting-started/introduction)
 
-## Contributing 🤝
-Contributions are welcome! If you find any errors or have suggestions for additional content, please feel free to open an issue or submit a pull request.
