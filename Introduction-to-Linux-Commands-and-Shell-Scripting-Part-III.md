@@ -126,7 +126,10 @@ Estos son solo algunos de los temas adicionales de las transcripciones. Continua
   - `./script.sh`
 
 
+---
 
+*Cited from*: [Hands-on Introduction to Linux Commands and Shell Scripting](https://www.coursera.org/learn/hands-on-introduction-to-linux-commands-and-shell-scripting/)
 
+---
 
 
